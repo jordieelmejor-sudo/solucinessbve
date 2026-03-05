@@ -1,0 +1,192 @@
+/*!
+Theme Name: Loantrust
+Theme URI: https://www.templatemonster.com/vendors/zemez
+Author: Zemez
+Author URI: https://zemez.io/
+Description: Loantrust theme.
+Template: kava
+Version: 1.0.1
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: loantrust
+Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+DocumentationID: loantrust
+Template Id: prod-16489
+*/
+
+#toTop {
+	cursor: pointer;
+}
+
+.testimonials-home .jet-testimonials__content{
+	padding: 50px 50px 40px 50px;
+}
+/* --------------------------------------------------------------
+## Calculated Fields Form
+--------------------------------------------------------------*/
+#fbuilder .top_aligned .fields label {
+	margin-bottom: 0px;
+	display: inline-block; 
+   font-family: Lato, sans-serif;
+   font-size: 18px;
+   font-weight: 300;
+   line-height: 1.5;
+   letter-spacing: 0;
+   color: rgba(255, 255, 255, 0.5);
+}
+  
+  /* #fbuilder .cff-container-field {
+	margin-left: -20px;
+	margin-right: -20px; } */
+  
+  #fbuilder .cff-button-field {
+	margin-top: 36px;
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-wrap: wrap;
+	flex-wrap: wrap;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center; }
+	#fbuilder .cff-button-field span.uh {
+	  position: relative;
+	  line-height: 1.375;
+	  margin-top: 1px;
+	  margin-top: 25px;
+	  padding-left: 36px; 
+	  font-family: Lato, sans-serif;
+	  font-size: 16px;
+	  font-weight: 300;
+	  letter-spacing: 0;
+	  color: rgba(255, 255, 255, 0.5);
+    }
+	  @media (min-width: 992px) {
+		#fbuilder .cff-button-field span.uh {
+		  -ms-flex-preferred-size: 68%;
+		  flex-basis: 68%;
+		  margin-top: 0;
+		  padding-left: 0; } }
+	  #fbuilder .cff-button-field span.uh::before {
+		content: "";
+		background-image: url(https://www.bancodevenezuela.com/wp-content/themes/loantrust/your_website_url_here/wp-content/uploads/2021/01/info.png);
+		background-size: cover;
+		font-size: 22px;
+		height: 22px;
+		width: 22px;
+		fill: #ffffff;
+		display: block;
+		position: absolute;
+		top: 3px;
+		left: 0px; }
+		@media (min-width: 992px) {
+		  #fbuilder .cff-button-field span.uh::before {
+			left: -30px; } }
+  
+  #fbuilder .pbreak .fields,
+  #fbuilder .pbreak .fform {
+	padding: 10px 20px 22px; }
+  
+  #fbuilder .fields .fields {
+	padding: 10px 20px; }
+	#fbuilder .fields .fields .r {
+	  font-size: 0; }
+  
+  #fbuilder .fields input,
+  #fbuilder .fields select,
+  #fbuilder .fields textarea {
+	padding: 13.5px 24px;
+	min-height: 56px; 
+    font-family: Lato, sans-serif;
+   font-size: 18px;
+   font-weight: 300;
+   line-height: 1.5;
+   letter-spacing: 0;
+   color: rgba(66,71,76,0.5);
+}
+input::placeholder {
+	font-family: Lato, sans-serif;
+   font-size: 18px;
+   font-weight: 300;
+   line-height: 1.5;
+   letter-spacing: 0;
+   color: rgba(66,71,76,0.5);
+}
+  
+  #fbuilder input[type="button"],
+  #fbuilder input[type="submit"] {
+	padding: 13.5px 31.5px;
+	letter-spacing: 1.8px;
+	margin-right: 6.1%; 
+	font-family: Poppins;
+	font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: 1.8px;
+    color: #ffffff;
+	background-color: #e53b24;}
+	#fbuilder input[type="button"]:hover,
+	#fbuilder input[type="submit"]:hover {
+	  background-color: rgb(204,34,11);}
+  
+  #fbuilder .cff-dropdown-field .dfield select {
+	background-image: url(https://www.bancodevenezuela.com/wp-content/themes/loantrust/your_website_url_here/wp-content/uploads/2020/12/dropdown-arrow.png);
+	background-repeat: no-repeat;
+	background-position: right 24px center;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none; }
+	.decorate .elementor-widget-container .elementor-text-editor p::before{
+		content:"";
+		position: absolute;
+		left: 0;
+		top: 0;
+		width: calc(100% + 6px);
+		height: 100%;
+		z-index: -1;
+		transform: skewX(18deg);
+		transform-origin: 0 100%;
+	}
+	#fbuilder .top_aligned .fields .dfield{
+		padding-top: 4px !important;
+	}
+
+	#fbuilder .pbreak .fields, #fbuilder .pbreak .fform{
+
+		padding: 5px 20px 27px 20px !important;
+	}
+.decorate .elementor-widget-container .elementor-text-editor p{
+	padding-bottom: 3px;
+}
+@media screen and (min-width: 320px) and (max-width: 767px){
+	#fbuilder .col-xs-4{
+		width: 100% !important;
+	}
+	 .col-xs-4 {
+	   max-width: 100% !important;
+}}
+.recent_post-title ul{
+list-style: none;
+margin: 0;
+}
+.recent_post-title li{
+	font-family: Poppins, sans-serif;
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 1.125;
+	margin-bottom: 10px;
+}
+.recent_post-title a{
+	color: #262d36 !important;
+}
+.recent_post-title a:hover{
+	color: #e53b24;
+}
+@media screen and (min-width: 320px) and (max-width: 768px){
+.services-subscribe input::placeholder {
+	font-size: 12px;
+  }
+}
+#fbuilder div.cpefb_error{
+	margin-top: 7px !important;
+}
